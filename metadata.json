@@ -1,0 +1,6 @@
+{
+  "name": "MedAbstain \u2014 Clinical LLM Abstention & Uncertainty Benchmark",
+  "description": "Unified evaluation workbench for medical multiple-choice QA abstention, conformal prediction (LAC/APS), and context-omission perturbations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
